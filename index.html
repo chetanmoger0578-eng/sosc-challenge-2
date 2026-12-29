@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PR Preflight Checklist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>PR Preflight Checklist</h1>
+      <p>Beginner-friendly checklist to avoid common Pull Request rejections</p>
+    </header>
+
+    <main>
+      <form id="preflightForm">
+        <div class="form-group">
+          <label for="gitBranch">Git Branch Name</label>
+          <input type="text" id="gitBranch" name="gitBranch" placeholder="e.g., feature/login-page" required>
+        </div>
+
+        <div class="form-group">
+          <label for="prTitle">PR Title</label>
+          <input type="text" id="prTitle" name="prTitle" placeholder="e.g., Add login page with form validation" required>
+        </div>
+
+        <div class="form-group">
+          <label for="issueNumber">Issue Number (optional)</label>
+          <input type="text" id="issueNumber" name="issueNumber" placeholder="e.g., #123">
+        </div>
+
+        <div class="form-group">
+          <label for="prTemplate">PR Template or CONTRIBUTING.md</label>
+          <textarea id="prTemplate" name="prTemplate" rows="8" cols="100" placeholder="Paste your repository's PR template or CONTRIBUTING.md content here"></textarea>
+        </div>
+      </form>
+    </main>
+
+    <div class="actions">
+      <button type="submit" id="runCheck" class="btn-primary">Run Preflight Check</button>
+    </div>
+  </div>
+
+  <div id="results" class="results" style="display: none;"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
